@@ -17,6 +17,7 @@
         <a href="#about">About</a>
         <a href="#accomplishments">Accomplishments</a>
         <a href="#projects">Projects</a>
+        <a href="#portfolio-builder">Builder</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -24,9 +25,9 @@
     <main id="top">
       <section class="hero">
         <div class="hero-content">
-          <p class="eyebrow">Educator • Mentor • Lifelong Learner</p>
-          <h1>Helping students grow with purpose, confidence, and curiosity.</h1>
-          <p class="hero-copy">
+          <p class="eyebrow" data-edit-target="tagline">Educator | Mentor | Lifelong Learner</p>
+          <h1 data-edit-target="headline">Helping students grow with purpose, confidence, and curiosity.</h1>
+          <p class="hero-copy" data-edit-target="intro">
             Welcome to my professional teaching portfolio. This website highlights
             my classroom practice, accomplishments, leadership work, and projects
             that support meaningful student learning.
@@ -46,7 +47,7 @@
         <div class="about-grid">
           <article>
             <h3>My Philosophy</h3>
-            <p>
+            <p data-edit-target="philosophy">
               I believe every learner deserves a classroom where they feel seen,
               supported, challenged, and encouraged to do their best work. My goal
               is to make lessons practical, engaging, and connected to real life.
@@ -63,7 +64,7 @@
           </article>
           <article>
             <h3>Professional Values</h3>
-            <p>
+            <p data-edit-target="values">
               I value integrity, patience, collaboration, continuous improvement,
               and a learning environment where students are motivated to take part.
             </p>
@@ -81,7 +82,7 @@
             <span>01</span>
             <div>
               <h3>Teaching Recognition</h3>
-              <p>
+              <p data-edit-target="recognition">
                 Add awards, certificates, commendations, or recognition received
                 from your school, division, community, or professional groups.
               </p>
@@ -91,7 +92,7 @@
             <span>02</span>
             <div>
               <h3>Student Success</h3>
-              <p>
+              <p data-edit-target="studentSuccess">
                 Share stories of student improvement, competitions, learning
                 outcomes, classroom achievements, or academic growth.
               </p>
@@ -101,7 +102,7 @@
             <span>03</span>
             <div>
               <h3>Leadership and Service</h3>
-              <p>
+              <p data-edit-target="leadership">
                 Include committee work, training facilitation, mentoring, school
                 programs, outreach, or community involvement.
               </p>
@@ -118,21 +119,21 @@
         <div class="project-grid">
           <article class="project-card">
             <h3>Interactive Lessons</h3>
-            <p>
+            <p data-edit-target="interactiveLessons">
               Present digital lessons, worksheets, presentations, or activities
               that made learning more engaging for students.
             </p>
           </article>
           <article class="project-card">
             <h3>School Programs</h3>
-            <p>
+            <p data-edit-target="schoolPrograms">
               Highlight programs you helped organize, lead, document, or improve
               for learners, parents, teachers, or the school community.
             </p>
           </article>
           <article class="project-card">
             <h3>Research and Innovation</h3>
-            <p>
+            <p data-edit-target="research">
               Add action research, classroom innovations, learning materials, or
               teaching strategies you developed and tested.
             </p>
@@ -148,23 +149,118 @@
         <dl>
           <div>
             <dt>Education</dt>
-            <dd>Add your degree, school, and year graduated.</dd>
+            <dd data-edit-target="education">Add your degree, school, and year graduated.</dd>
           </div>
           <div>
             <dt>Certifications</dt>
-            <dd>Add licenses, certificates, seminars, and completed trainings.</dd>
+            <dd data-edit-target="certifications">Add licenses, certificates, seminars, and completed trainings.</dd>
           </div>
           <div>
             <dt>Experience</dt>
-            <dd>Add your teaching roles, grade levels, subjects, and schools.</dd>
+            <dd data-edit-target="experience">Add your teaching roles, grade levels, subjects, and schools.</dd>
           </div>
         </dl>
+      </section>
+
+      <section class="section builder" id="portfolio-builder">
+        <div class="section-heading">
+          <p class="eyebrow">Portfolio Builder</p>
+          <h2>Edit Descriptions and Upload Files</h2>
+          <p>
+            Use these fields to draft your portfolio content and attach supporting
+            files. Your changes are saved in this browser for review before we
+            make them permanent in the website code.
+          </p>
+        </div>
+
+        <div class="builder-layout">
+          <form class="editor-panel" id="portfolioForm">
+            <label for="taglineInput">Tagline</label>
+            <input id="taglineInput" name="tagline" type="text" />
+
+            <label for="headlineInput">Main headline</label>
+            <textarea id="headlineInput" name="headline" rows="3"></textarea>
+
+            <label for="introInput">Welcome description</label>
+            <textarea id="introInput" name="intro" rows="4"></textarea>
+
+            <label for="philosophyInput">Teaching philosophy</label>
+            <textarea id="philosophyInput" name="philosophy" rows="4"></textarea>
+
+            <label for="valuesInput">Professional values</label>
+            <textarea id="valuesInput" name="values" rows="3"></textarea>
+
+            <label for="recognitionInput">Awards and recognition</label>
+            <textarea id="recognitionInput" name="recognition" rows="4"></textarea>
+
+            <label for="studentSuccessInput">Student success stories</label>
+            <textarea id="studentSuccessInput" name="studentSuccess" rows="4"></textarea>
+
+            <label for="leadershipInput">Leadership and service</label>
+            <textarea id="leadershipInput" name="leadership" rows="4"></textarea>
+
+            <label for="interactiveLessonsInput">Interactive lessons</label>
+            <textarea id="interactiveLessonsInput" name="interactiveLessons" rows="3"></textarea>
+
+            <label for="schoolProgramsInput">School programs</label>
+            <textarea id="schoolProgramsInput" name="schoolPrograms" rows="3"></textarea>
+
+            <label for="researchInput">Research and innovation</label>
+            <textarea id="researchInput" name="research" rows="3"></textarea>
+
+            <label for="educationInput">Education</label>
+            <textarea id="educationInput" name="education" rows="3"></textarea>
+
+            <label for="certificationsInput">Certifications and trainings</label>
+            <textarea id="certificationsInput" name="certifications" rows="3"></textarea>
+
+            <label for="experienceInput">Teaching experience</label>
+            <textarea id="experienceInput" name="experience" rows="3"></textarea>
+
+            <div class="form-actions">
+              <button class="button primary" type="submit">Save Changes</button>
+              <button class="button plain" id="resetButton" type="button">Reset Draft</button>
+            </div>
+          </form>
+
+          <aside class="upload-panel">
+            <h3>Supporting Files</h3>
+            <p>
+              Add certificates, classroom photos, PDFs, presentations, or sample
+              learning materials. Files are previewed on this page for your device.
+            </p>
+
+            <label for="fileTitleInput">File title</label>
+            <input
+              id="fileTitleInput"
+              type="text"
+              placeholder="Example: Best Teacher Award Certificate"
+            />
+
+            <label for="fileDescriptionInput">File description</label>
+            <textarea
+              id="fileDescriptionInput"
+              rows="3"
+              placeholder="Describe what this file shows or proves."
+            ></textarea>
+
+            <label for="portfolioFileInput">Choose file</label>
+            <input
+              id="portfolioFileInput"
+              type="file"
+              accept="image/*,.pdf,.doc,.docx,.ppt,.pptx"
+            />
+
+            <button class="button primary" id="addFileButton" type="button">Add File</button>
+            <div class="file-list" id="fileList" aria-live="polite"></div>
+          </aside>
+        </div>
       </section>
 
       <section class="section contact" id="contact">
         <div>
           <p class="eyebrow">Contact</p>
-          <h2>Let’s Connect</h2>
+          <h2>Let's Connect</h2>
           <p>
             Add your professional email, school profile, LinkedIn, Facebook page,
             or any contact link you want visitors to use.
@@ -175,7 +271,8 @@
     </main>
 
     <footer>
-      <p>© 2026 Teacher Portfolio. Built with care for the web.</p>
+      <p>Copyright 2026 Teacher Portfolio. Built with care for the web.</p>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
